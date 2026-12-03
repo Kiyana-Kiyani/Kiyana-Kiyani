@@ -55,10 +55,10 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 * Used **Redis GeoSearch** and **SignalR** for real-time location tracking and courier assignments.
 * *Tested with xUnit, Moq, and Testcontainers; automated via GitHub Actions.*
 
-⚙️ **Industrial Production Monitoring System**
-* Platform for collecting real-time production data from industrial devices using TCP socket communication.
-* Designed a custom binary communication protocol and reliable connection monitoring.
-* Handled manufacturing data processing and shift calculations using **SQL Server** and **Dapper**.
+⚙️ **Industrial Production Monitoring System (Rizan Felez, Freelance)**
+* Built a .NET TCP socket server that collected real-time production data from over 100 factory devices at the same time, using a custom binary packet format with CRC.
+* Implemented an asynchronous processing pipeline (packet parsing, DTO mapping, service and Dapper repository layers) that stored machine events in **SQL Server**, with **Serilog** logging and validation of incomplete packets.
+* Calculated downtime per machine and per operator, shift-based working hours and output quantities for production reports exported to Excel.
 
 ---
 
