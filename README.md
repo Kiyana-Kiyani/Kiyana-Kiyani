@@ -2,7 +2,7 @@
 
 ### 👨🏻‍💻 Backend Software Engineer (.NET) | Based in Berlin, Germany 🇩🇪
 
-I am a Software Engineer with over 3 years of experience building, maintaining, and optimizing enterprise backend applications. I specialize in the **C# / .NET ecosystem** and have a strong passion for understanding how systems behave in production, troubleshooting complex incidents, and improving software performance and reliability. 
+I am a Software Engineer with 3 years of experience building, maintaining, and optimizing enterprise backend applications. I specialize in the **C# / .NET ecosystem** and have a strong passion for understanding how systems behave in production, troubleshooting complex incidents, and improving software performance and reliability. I also build **React and TypeScript** frontends and deploy to **Azure**.
 
 Outside of my professional work, I love exploring modern distributed systems, event-driven architecture, and clean coding practices.
 
@@ -14,51 +14,64 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 - 💻 Experienced in building REST APIs, managing authentication/authorization, and optimizing SQL Server databases.
 - 🔍 Passionate about root cause analysis, logging, and finding performance bottlenecks in real-world environments.
 - 🏗️ Deep interest in **Clean Architecture**, **CQRS**, **Domain-Driven Design (DDD)**, and **Event-Driven Architecture**.
+- ☁️ Deploy containerized .NET services to **Azure** with GitHub Actions CI/CD.
 - 🌱 Currently learning German (A2) and continuously expanding my DevOps and testing toolkit.
 
 ---
 
 ### 🛠️ Tech Stack & Skills
 
-**Languages & Frameworks**  
-`C#` `ASP.NET Core` `.NET` `Entity Framework Core` `Dapper` `SignalR` 
+**Backend**  
+`C#` `ASP.NET Core` `.NET` `Entity Framework Core` `Dapper` `SignalR` `FluentValidation`
+
+**Frontend**  
+`React` `TypeScript` `TanStack Query` `React Router` `Tailwind CSS` `Vite`
 
 **Architecture & Patterns**  
-`RESTful APIs` `Clean Architecture` `CQRS` `MediatR` `DDD` `Event-Driven Architecture` `Outbox Pattern`
+`RESTful APIs` `OpenAPI/Swagger` `Clean Architecture` `CQRS` `MediatR` `DDD` `Event-Driven Architecture` `Outbox & Inbox Patterns`
 
 **Databases & Messaging**  
-`Microsoft SQL Server` `Redis` `RabbitMQ` `MassTransit` 
+`Microsoft SQL Server` `Redis` `RabbitMQ` `MassTransit` `Query Optimization`
 
 **Authentication & Security**  
-`OAuth2` `JWT` `Refresh Token Rotation` `Role-Based Access Control (RBAC)`
+`OAuth2` `JWT` `Refresh Token Rotation` `Role-Based Access Control (RBAC)` `Rate Limiting`
 
-**Testing & DevOps**  
-`xUnit` `Moq` `Testcontainers` `Docker` `Git` `GitHub Actions` `CI/CD`
+**Testing**  
+`xUnit` `Moq` `FluentAssertions` `Testcontainers` `Vitest` `React Testing Library`
+
+**Cloud & DevOps**  
+`Azure Container Apps` `Azure SQL` `Azure Static Web Apps` `Azure DevOps` `Docker` `Git` `GitHub Actions` `CI/CD`
 
 ---
 
 ### 💼 Experience Highlights
 
-**Software Engineer @ Chargoon** *(Oct 2022 - Aug 2025)*
+**Software Engineer @ Chargoon** *(Jan 2022 - Nov 2024)*
 * Developed and maintained public REST APIs and backend services for a large-scale enterprise office automation platform.
 * Built OAuth2-based authentication features, account lockouts, and secure IP validation mechanisms.
 * Improved application performance by optimizing SQL queries and search workflows (reducing search result sets for efficient loading).
 * Investigated and resolved production issues across diverse customer environments.
+* Wrote unit and integration tests and used Docker and Azure DevOps (Repos, Pipelines, Boards) in development and deployment workflows.
 
 ---
 
 ### 📂 Featured Personal Projects
 
-📦 **OrderFlow: Event-Driven Order & Logistics Platform**
-* Backend logistics platform built with ASP.NET Core, Entity Framework Core, Clean Architecture, and DDD.
-* Implemented asynchronous communication using **RabbitMQ**, **MassTransit**, and the **Transactional Outbox pattern** for reliable event delivery.
-* Used **Redis GeoSearch** and **SignalR** for real-time location tracking and courier assignments.
-* *Tested with xUnit, Moq, and Testcontainers; automated via GitHub Actions.*
+📦 **[OrderFlow: Event-Driven Order & Logistics Platform (.NET & React)](https://github.com/Kiyana-Kiyani/OrderFlow)** · [Live demo](https://orderflow.kiyanakiyani.de)
+* Full-stack food delivery platform with live order tracking: an ASP.NET Core (.NET 10) REST API, two event-driven background workers, and a React + TypeScript single-page app, built with Clean Architecture, DDD, and CQRS/MediatR.
+* Asynchronous communication using **RabbitMQ**, **MassTransit**, the **Transactional Outbox and Inbox patterns**, and idempotent consumers.
+* Live updates with **SignalR** (Redis backplane) and courier matching with **Redis GeoSearch**.
+* Secured with ASP.NET Core Identity, refresh token rotation, role- and resource-based authorization, and per-IP rate limiting.
+* *177 automated tests (xUnit, Moq, Testcontainers, Vitest, React Testing Library); deployed to Azure Container Apps and Azure Static Web Apps via GitHub Actions.*
 
 ⚙️ **Industrial Production Monitoring System (Rizan Felez, Freelance)**
 * Built a .NET TCP socket server that collected real-time production data from over 100 factory devices at the same time, using a custom binary packet format with CRC.
 * Implemented an asynchronous processing pipeline (packet parsing, DTO mapping, service and Dapper repository layers) that stored machine events in **SQL Server**, with **Serilog** logging and validation of incomplete packets.
 * Calculated downtime per machine and per operator, shift-based working hours and output quantities for production reports exported to Excel.
+
+🤖 **SmartAnalysis: AI-Driven Backend Platform**
+* Backend system with ASP.NET Core Web API that integrates the **OpenAI API** to automate data analysis, with prompt engineering for accurate insights.
+* Stored unstructured AI outputs in **MongoDB** and optimized the system for faster response times.
 
 ---
 
