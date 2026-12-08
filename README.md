@@ -69,10 +69,6 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 * Implemented an asynchronous processing pipeline (packet parsing, DTO mapping, service and Dapper repository layers) that stored machine events in **SQL Server**, with **Serilog** logging and validation of incomplete packets.
 * Calculated downtime per machine and per operator, shift-based working hours and output quantities for production reports exported to Excel.
 
-🤖 **SmartAnalysis: AI-Driven Backend Platform**
-* Backend system with ASP.NET Core Web API that integrates the **OpenAI API** to automate data analysis, with prompt engineering for accurate insights.
-* Stored unstructured AI outputs in **MongoDB** and optimized the system for faster response times.
-
 ---
 
 ### 📫 Let's Connect!
