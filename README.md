@@ -22,7 +22,7 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 ### 🛠️ Tech Stack & Skills
 
 **Backend**  
-`C#` `ASP.NET Core` `.NET` `Entity Framework Core` `Dapper` `SignalR` `FluentValidation`
+`C#` `SQL` `ASP.NET Core` `.NET` `Entity Framework Core` `Dapper` `SignalR` `FluentValidation`
 
 **Frontend**  
 `React` `TypeScript` `TanStack Query` `React Router` `Tailwind CSS` `Vite`
@@ -33,14 +33,17 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 **Databases & Messaging**  
 `Microsoft SQL Server` `Redis` `RabbitMQ` `MassTransit` `Query Optimization`
 
-**Authentication & Security**  
-`OAuth2` `JWT` `Refresh Token Rotation` `Role-Based Access Control (RBAC)` `Rate Limiting`
+**Security & Networking**  
+`OAuth2` `JWT` `Refresh Token Rotation` `Role-Based Access Control (RBAC)` `Rate Limiting` `TCP/Sockets`
 
 **Testing**  
 `xUnit` `Moq` `FluentAssertions` `Testcontainers` `Vitest` `React Testing Library`
 
 **Cloud & DevOps**  
-`Azure Container Apps` `Azure SQL` `Azure Static Web Apps` `Azure DevOps` `Docker` `Git` `GitHub Actions` `CI/CD`
+`Azure Container Apps` `Azure SQL` `Azure Static Web Apps` `Azure DevOps` `Docker` `Git` `GitHub Actions` `CI/CD` `Serilog` `Seq`
+
+**AI-Assisted Development**  
+`Claude Code` `OpenAI Codex`
 
 ---
 
@@ -53,6 +56,13 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 * Investigated and resolved production issues across diverse customer environments.
 * Wrote unit and integration tests and used Docker and Azure DevOps (Repos, Pipelines, Boards) in development and deployment workflows.
 * Onboarded and supported a junior developer, including code reviews.
+
+---
+
+### 🎓 Education
+
+**B.Sc. Computer Engineering, Ferdowsi University of Mashhad** *(Oct 2018 - Feb 2024)*
+* Recognized in Germany: Anabin university status H+, degree rating A4.
 
 ---
 
