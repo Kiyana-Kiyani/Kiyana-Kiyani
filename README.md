@@ -53,7 +53,7 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 * Developed and maintained public REST APIs and backend services for an enterprise office automation platform used by 1,500+ organizations.
 * Built OAuth2-based authentication features, account lockouts, and secure IP validation mechanisms.
 * Improved application performance by optimizing SQL queries and search workflows (reducing search result sets for efficient loading).
-* Investigated and resolved production issues across diverse customer environments.
+* Investigated and resolved production issues, such as authentication failures and API timeouts, using application logs and database records.
 * Wrote unit and integration tests and used Docker and Azure DevOps (Repos, Pipelines, Boards) in development and deployment workflows.
 * Onboarded and supported a junior developer, including code reviews.
 
