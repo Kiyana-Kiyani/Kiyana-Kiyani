@@ -47,24 +47,25 @@ Outside of my professional work, I love exploring modern distributed systems, ev
 ### 💼 Experience Highlights
 
 **Software Engineer @ Chargoon** *(Jan 2022 - Nov 2024)*
-* Developed and maintained public REST APIs and backend services for a large-scale enterprise office automation platform.
+* Developed and maintained public REST APIs and backend services for an enterprise office automation platform used by 1,500+ organizations.
 * Built OAuth2-based authentication features, account lockouts, and secure IP validation mechanisms.
 * Improved application performance by optimizing SQL queries and search workflows (reducing search result sets for efficient loading).
 * Investigated and resolved production issues across diverse customer environments.
 * Wrote unit and integration tests and used Docker and Azure DevOps (Repos, Pipelines, Boards) in development and deployment workflows.
+* Onboarded and supported a junior developer, including code reviews.
 
 ---
 
 ### 📂 Featured Personal Projects
 
-📦 **[OrderFlow: Event-Driven Order & Logistics Platform (.NET & React)](https://github.com/Kiyana-Kiyani/OrderFlow)** · [Live demo](https://orderflow.kiyanakiyani.de)
+📦 **[OrderFlow: Event-Driven Order & Logistics Platform (.NET & React)](https://github.com/Kiyana-Kiyani/OrderFlow)** · [Live demo](https://orderflow.kiyanakiyani.de) · *(Apr 2026 - Present)*
 * Full-stack food delivery platform with live order tracking: an ASP.NET Core (.NET 10) REST API, two event-driven background workers, and a React + TypeScript single-page app, built with Clean Architecture, DDD, and CQRS/MediatR.
 * Asynchronous communication using **RabbitMQ**, **MassTransit**, the **Transactional Outbox and Inbox patterns**, and idempotent consumers.
 * Live updates with **SignalR** (Redis backplane) and courier matching with **Redis GeoSearch**.
 * Secured with ASP.NET Core Identity, refresh token rotation, role- and resource-based authorization, and per-IP rate limiting.
 * *177 automated tests (xUnit, Moq, Testcontainers, Vitest, React Testing Library); deployed to Azure Container Apps and Azure Static Web Apps via GitHub Actions.*
 
-⚙️ **Industrial Production Monitoring System (Rizan Felez, Freelance)**
+⚙️ **Industrial Production Monitoring System (Rizan Felez, Freelance, Part-time)** *(Mar 2024 - Nov 2024)*
 * Built a .NET TCP socket server that collected real-time production data from over 100 factory devices at the same time, using a custom binary packet format with CRC.
 * Implemented an asynchronous processing pipeline (packet parsing, DTO mapping, service and Dapper repository layers) that stored machine events in **SQL Server**, with **Serilog** logging and validation of incomplete packets.
 * Calculated downtime per machine and per operator, shift-based working hours and output quantities for production reports exported to Excel.
